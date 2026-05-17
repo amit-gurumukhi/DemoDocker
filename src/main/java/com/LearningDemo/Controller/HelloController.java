@@ -11,6 +11,7 @@ public class HelloController {
     public String hello() throws Exception {
         String hostname = InetAddress.getLocalHost().getHostName();
         return "Hello from Docker + Kubernetes! Served by pod: " + hostname;
+
     }
 
 }
